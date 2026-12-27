@@ -1,4 +1,4 @@
-package dto;
+package com.example.SpringAOP.dto;
 
 public class Student {
     private String name;
