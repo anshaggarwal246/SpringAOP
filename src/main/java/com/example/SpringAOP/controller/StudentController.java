@@ -13,7 +13,7 @@ import com.example.SpringAOP.service.StudentServiceImpl;
 public class StudentController {
     private StudentService studentService;
 
-    public StudentController(StudentServiceImpl studentService) {
+    public StudentController(StudentService studentService) {
         this.studentService = studentService;
     }
 

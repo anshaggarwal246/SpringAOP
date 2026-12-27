@@ -1,10 +1,11 @@
 package com.example.SpringAOP.service;
 
 import com.example.SpringAOP.dto.Student;
+import org.springframework.stereotype.Component;
 import org.springframework.stereotype.Service;
 import com.example.SpringAOP.repository.StudentRepository;
 
-@Service
+@Component
 public class StudentServiceImpl implements StudentService{
 
     private StudentRepository studentRepository;
