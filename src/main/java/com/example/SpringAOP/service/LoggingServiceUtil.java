@@ -1,7 +1,7 @@
 package com.example.SpringAOP.service;
 
 public class LoggingServiceUtil {
-    
+
     public static void logStart(String className, String methodName) {
         System.out.println("Executing -> " + className + " : " + methodName);
     }
