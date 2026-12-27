@@ -5,7 +5,7 @@ import org.apache.juli.logging.Log;
 import org.springframework.context.annotation.Primary;
 import org.springframework.stereotype.Component;
 
-@Primary
+//@Primary
 @Component
 public class LoggingDecorator implements StudentService{
 
